@@ -3,13 +3,13 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 1. Zigbee-verkot: taajuudet / kanavat
 Zigbee on energiatehokas, lyhyen kantaman langaton radioteknologia
 
-2. Thread-verkot: taajuudet / kanavat
+
 
 Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
 
 <img width="1080" height="700" alt="Untitled Diagram213213123 drawio" src="https://github.com/user-attachments/assets/589b5216-93b5-446c-9e7a-e06715ead0b4" />
 
-3. Mikä on Matter-standardi
+
 
 ## Zigbee
 | Frequency Band (MHz) | Frequency Range (MHz) | Modulation Technique | Bit Rate (Kbps) | Country | Number of Channels |
@@ -18,7 +18,7 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 915 | 902-928 | BPSK | 40 | USA and Australia | 1-10, 13 (North America)
 2400 | 2400-2483.5 | OQPSK | 250 | Worldwide | 16
 
-
+2. Thread-verkot: taajuudet / kanavat
 ## Thread
 | Center Frequency | Frequency Range | Bandwidth | No. of Channels | Data Rate |
 |---|---|---|---|---|
@@ -37,7 +37,7 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 | SSID          | ❌           | vain Wi-Fi   
 
 
-
+3. Mikä on Matter-standardi
 
 Thread = moderni, IP-pohjainen, avoimempi
 
