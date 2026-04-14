@@ -5,6 +5,7 @@ Zigbee on energiatehokas, lyhyen kantaman langaton radioteknologia
 
 2. Thread-verkot: taajuudet / kanavat
 
+Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
 
 3. Mikä on Matter-standardi
 
