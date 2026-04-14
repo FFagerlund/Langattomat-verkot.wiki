@@ -3,13 +3,10 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 # Zigbee-verkot: taajuudet / kanavat
 
 Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu WPAN-standardi perheeseen.
-
 Zigbee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
-
+Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon.
 Zigbee-laitteiden käyttäminen vaatii yhteensopivan keskittimen
 
-
-Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon. Vuonna 2016 julkaistun Zigbee 3.0:n merkittävin uudistus oli laiteprofiilien yhdistäminen BDB (Base Device Behavior) -mallin alle, mikä lisäsi yhteensopivuutta eri valmistajien välillä.
 
 Zigbee verkkotopologiat 
 Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
