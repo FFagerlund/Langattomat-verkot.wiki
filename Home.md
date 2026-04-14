@@ -17,7 +17,6 @@ Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 
 
 Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
-<img width="1500" height="1100" alt="Untitled Diagrtöoaitpiajptjawam drawio" src="https://github.com/user-attachments/assets/cfe027a4-4075-4c6f-913e-e862ae61c53a" />
 
 
 
