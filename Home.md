@@ -2,17 +2,17 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 
 # Zigbee-verkot: taajuudet / kanavat
 
-Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu WPAN-standardi perheeseen.
+Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu _WPAN-standardi_ perheeseen.
 Zigbee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
 Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon.
 Zigbee-laitteiden käyttäminen vaatii yhteensopivan keskittimen
-
+Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
 
 Zigbee verkkotopologiat 
 Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 <img alt="Untitled Diagrtöoaitpiajptjawam drawio" src="https://github.com/user-attachments/assets/35caebc4-b9bf-49eb-874d-24a3354c4cad" />
 
-Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
+
 
 
 
