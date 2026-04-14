@@ -12,11 +12,13 @@ Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-lai
 
 Zigbee verkkotopologiat 
 Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
-<img width="1080" height="700" alt="Untitled Diagram213213123 drawio" src="https://github.com/user-attachments/assets/3a188068-10ba-4580-b0a0-6455b2fa5b9e" />
+
 
 
 
 Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
+<img width="1500" height="1100" alt="Untitled Diagrtöoaitpiajptjawam drawio" src="https://github.com/user-attachments/assets/cfe027a4-4075-4c6f-913e-e862ae61c53a" />
+
 
 
 Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
