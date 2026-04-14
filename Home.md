@@ -1,13 +1,26 @@
 Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä kustakin oma Wiki-sivu
 
 1. Zigbee-verkot: taajuudet / kanavat
-Zigbee on energiatehokas, lyhyen kantaman langaton radioteknologia
 
+Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu WPAN-standardi perheeseen.
+
+ZigBee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
+
+ZigBee-laitteiden käyttäminen vaatii yhteensopivan keskittimen
+
+Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon. Vuonna 2016 julkaistun Zigbee 3.0:n merkittävin uudistus oli laiteprofiilien yhdistäminen BDB (Base Device Behavior) -mallin alle, mikä lisäsi yhteensopivuutta eri valmistajien välillä.
+
+Zigbee verkkotopologiat 
+Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
+
+<img width="1080" height="700" alt="Untitled Diagram213213123 drawio" src="https://github.com/user-attachments/assets/589b5216-93b5-446c-9e7a-e06715ead0b4" />
+
+Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
 
 
 Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
 
-<img width="1080" height="700" alt="Untitled Diagram213213123 drawio" src="https://github.com/user-attachments/assets/589b5216-93b5-446c-9e7a-e06715ead0b4" />
+
 
 
 
