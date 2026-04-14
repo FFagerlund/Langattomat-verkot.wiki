@@ -40,3 +40,5 @@ Zigbee = older wireless protocol, widely used, often needs a hub
 Thread = newer wireless protocol, IP-based, more efficient and future-focused
 
 Matter = compatibility standard that can run on top of Thread/Wi-Fi to unify devices
+
+Matter on avoin älykkään kodin yhteysprotokolla, joka mahdollistaa viestinnän laitteiden, mobiilisovellusten ja pilvipalvelujen välillä.
