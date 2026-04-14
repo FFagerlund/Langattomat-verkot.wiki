@@ -1,6 +1,7 @@
 Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä kustakin oma Wiki-sivu
 
 1. Zigbee-verkot: taajuudet / kanavat
+Zigbee on energiatehokas, lyhyen kantaman langaton radioteknologia
 
 ZigBee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
 
