@@ -3,12 +3,11 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 1. Zigbee-verkot: taajuudet / kanavat
 Zigbee on energiatehokas, lyhyen kantaman langaton radioteknologia
 
-
-<img width="1080" height="700" alt="Untitled Diagram213213123 drawio" src="https://github.com/user-attachments/assets/589b5216-93b5-446c-9e7a-e06715ead0b4" />
-
 2. Thread-verkot: taajuudet / kanavat
 
 Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
+
+<img width="1080" height="700" alt="Untitled Diagram213213123 drawio" src="https://github.com/user-attachments/assets/589b5216-93b5-446c-9e7a-e06715ead0b4" />
 
 3. Mikä on Matter-standardi
 
