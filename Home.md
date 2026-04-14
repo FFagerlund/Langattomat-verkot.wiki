@@ -15,4 +15,5 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 
 
 Thread = moderni, IP-pohjainen, avoimempi
+
 Zigbee = vanhempi, hub-pohjainen, laajempi laitetuki
