@@ -29,3 +29,11 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 Thread = moderni, IP-pohjainen, avoimempi
 
 Zigbee = vanhempi, hub-pohjainen, laajempi laitetuki
+
+
+
+Zigbee = older wireless protocol, widely used, often needs a hub
+
+Thread = newer wireless protocol, IP-based, more efficient and future-focused
+
+Matter = compatibility standard that can run on top of Thread/Wi-Fi to unify devices
