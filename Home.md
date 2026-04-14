@@ -3,6 +3,9 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
  https://www.everythingrf.com/community/zigbee-frequency-bands
 
 1. Zigbee-verkot: taajuudet / kanavat
+
+https://www.everythingrf.com/community/what-is-thread
+
 2. Thread-verkot: taajuudet / kanavat
 3. Mikä on Matter-standardi
 
