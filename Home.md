@@ -2,6 +2,8 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 
 1. Zigbee-verkot: taajuudet / kanavat
 Zigbee on energiatehokas, lyhyen kantaman langaton radioteknologia
+<img width="1150" height="720" alt="Untitled Diagrammmmmmmmmmmmmmmm drawio" src="https://github.com/user-attachments/assets/3ff62e04-17cd-45f9-a558-c4991c2b644f" />
+
 
 2. Thread-verkot: taajuudet / kanavat
 
