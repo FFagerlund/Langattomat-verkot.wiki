@@ -3,6 +3,8 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
  https://www.everythingrf.com/community/zigbee-frequency-bands
 
 1. Zigbee-verkot: taajuudet / kanavat
+ZigBee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
+
 2. Thread-verkot: taajuudet / kanavat
 3. Mikä on Matter-standardi
 
