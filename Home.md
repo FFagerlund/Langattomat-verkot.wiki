@@ -42,3 +42,10 @@ Thread = newer wireless protocol, IP-based, more efficient and future-focused
 Matter = compatibility standard that can run on top of Thread/Wi-Fi to unify devices
 
 Matter on avoin älykkään kodin yhteysprotokolla, joka mahdollistaa viestinnän laitteiden, mobiilisovellusten ja pilvipalvelujen välillä.
+
+
+
+Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen
+sekä terveydenhuoltoon. Vuonna 2016 julkaistun Zigbee 3.0:n merkittävin uudistus
+oli laiteprofiilien yhdistäminen BDB (Base Device Behavior) -mallin alle [90, s. 28],
+mikä lisäsi yhteensopivuutta eri valmistajien välillä.
