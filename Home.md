@@ -7,7 +7,7 @@ Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standard
 Zigbee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
 
 Zigbee-laitteiden käyttäminen vaatii yhteensopivan keskittimen
-<img alt="Untitled Diagrtöoaitpiajptjawam drawio" src="https://github.com/user-attachments/assets/be989211-95ef-445a-a5f1-913c9e5604ed" />
+<img width="881" height="573" alt="Untitled Diagrtöoaitpiajptjawam drawio" src="https://github.com/user-attachments/assets/35caebc4-b9bf-49eb-874d-24a3354c4cad" />
 
 Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon. Vuonna 2016 julkaistun Zigbee 3.0:n merkittävin uudistus oli laiteprofiilien yhdistäminen BDB (Base Device Behavior) -mallin alle, mikä lisäsi yhteensopivuutta eri valmistajien välillä.
 
