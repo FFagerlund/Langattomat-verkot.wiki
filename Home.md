@@ -25,6 +25,14 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 2450 MHz | 2400 - 2500 MHz | 100 MHz | 100 MHz | 250 Kbps 
 
 
+| Käsite | Threadissä? | Selitys |
+|---|---|---|
+| ISM-kaista    | ✅           | 2.4 GHz radioalue    
+| Access Point  | ❌           | Wi-Fi-käsite         
+| Edge device   | ✅           | sensorit, lamput     
+| Router        | ✅           | mesh-reititys        
+| Border Router | ✅           | yhdistää internetiin 
+| SSID          | ❌           | vain Wi-Fi   
 
 
 
