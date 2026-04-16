@@ -10,3 +10,5 @@ yhdessä kehittämä stantardi jolla on tarkoitus hallita älykodin eri laitteit
 # yleistä
 
 Kytketyt laitteet voivat viestiä keskenään talon sisäisesti ilman yhteyttä pilvipalveluun.
+
+Matterin toiminta perustuu IP-protokollan käyttöön. Matter toimii Wi-Fin, Ethernetin ja mesh-verkkoprotokolla Threadin kautta. Thread on tarkoitettu vähän kaistanleveyttä vaativille laitteille, kuten hehkulamppuille tai antureille, ja Wi-Fi tai Ethernet on tarkoitettu suuremman kaistanleveyden laitteille, kuten suoratoistomediasoittimille ja kameroille. Matter käyttää Bluetooth LE:tä laitteiden asennuksessa
