@@ -54,5 +54,5 @@ Thread = moderni, IP-pohjainen, avoimempi
 
 Zigbee = vanhempi, hub-pohjainen, laajempi laitetuki
 
-Matter on avoin älykkään kodin yhteysprotokolla, joka mahdollistaa viestinnän laitteiden, mobiilisovellusten ja pilvipalvelujen välillä.
+Matter = avoin älykkään kodin yhteysprotokolla, joka mahdollistaa viestinnän laitteiden, mobiilisovellusten ja pilvipalvelujen välillä.
 
