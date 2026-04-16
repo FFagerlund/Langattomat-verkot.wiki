@@ -52,6 +52,9 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 
 # Mikä on Matter-standardi
 
+https://www.bosch-smarthome.com/fi/fi/yhteensopivuus/matter-standard/
+
+https://fi.wikipedia.org/wiki/Matter_(standardi)
 Thread = moderni, IP-pohjainen, avoimempi
 
 Zigbee = vanhempi, hub-pohjainen, laajempi laitetuki
