@@ -59,17 +59,6 @@ Thread ei ole Zigbeen tapaan uuden standardin määrittelevä teknologia, vaan T
 | SSID          | ❌           | vain Wi-Fi   
 
 
-# Mikä on Matter-standardi
-
-https://www.bosch-smarthome.com/fi/fi/yhteensopivuus/matter-standard/
-
-https://fi.wikipedia.org/wiki/Matter_(standardi)
-Thread = moderni, IP-pohjainen, avoimempi
-
-Zigbee = vanhempi, hub-pohjainen, laajempi laitetuki
-
-Matter = avoin älykkään kodin yhteysprotokolla, joka mahdollistaa viestinnän laitteiden, mobiilisovellusten ja pilvipalvelujen välillä.
-
 | Key Factors | Zigbee | Thread |
 |---|---|---|
 | Operating OSI Layers | Physical & MAC | Physical & MAC
@@ -84,3 +73,9 @@ Matter = avoin älykkään kodin yhteysprotokolla, joka mahdollistaa viestinnän
 | Power Performance for Application Packets | Good | Excellent
 | IP Native Integration | None | Yes (IPv6-based protocol)
 | Industry Forum Breadth & Size | Large (Zigbee Alliance) | Large (Thread Group)
+
+# Mikä on Matter-standardi
+
+https://www.bosch-smarthome.com/fi/fi/yhteensopivuus/matter-standard/
+
+https://fi.wikipedia.org/wiki/Matter_(standardi)
