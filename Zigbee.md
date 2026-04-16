@@ -11,6 +11,7 @@ Zigbee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordina
 Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon.
 
 Zigbee-laitteiden käyttäminen vaatii yhteensopivan keskittimen
+
 Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
 
 Zigbee verkkotopologiat 
