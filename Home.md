@@ -1,1 +1,1 @@
-Welcome to the Langattomat-verkot wiki!
+Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä kustakin oma Wiki-sivu
