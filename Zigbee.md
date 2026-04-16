@@ -35,9 +35,9 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 ## Thread taajuuskaistat
 | Keskitaajuus | Taajuusalue | Kaistanleveys| Kanavien määrä | Tiedonsiirtonopeus |
 |---|---|---|---|---|
-868.3 MHz | 868 - 868.6 MHz | 0.6 MHz | 1 MHz | 250 Kbps
-915 MHz | 902 - 928 MHz | 26 MHz | 30 MHz | 250 Kbps
-2450 MHz | 2400 - 2500 MHz | 100 MHz | 100 MHz | 250 Kbps 
+868.3 MHz | 868 - 868.6 MHz | 0.6 MHz | 1  | 250 Kbps
+915 MHz | 902 - 928 MHz | 26 MHz | 1-10, 13  | 250 Kbps
+2450 MHz | 2400 - 2500 MHz | 100 MHz | 16  | 250 Kbps 
 
 
 | Käsite | Threadissä? | Selitys |
