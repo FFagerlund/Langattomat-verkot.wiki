@@ -30,18 +30,16 @@ Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 
 
 # Thread-verkot: taajuudet / kanavat
-Thread on IEEE 802.15.4 -standardin päälle rakentuville IoT-laitteille suunniteltu
+Thread on IEEE 802.15.4 -standardin päälle rakentuville IoT-laitteille suunniteltu alhaisen virrankulutuksen mesh-pohjainen verkkoprotokolla älykodin laitteille.
 
-Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin.
+Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin.
 Threadin kehittäminen on lähtenyt ajatuksesta, että tarvitaan helposti käyttöönotettava, toimintavarma, hyvin skaalautuva, tietoturvallinen sekä täysin IP-pohjainen verkkoteknologia, joka on yhteensopiva minkä tahansa sovelluskerroksen toteutuksen kanssa.
 
 IP-pohjaisuus on yksi Threadin merkittävimmistä eduista verrattaessa sitä muihin alhaisen virrankulutuksen WPAN-teknologioihin.
 
-Avoimille standardeille ja IPv6-teknologialle, jonka perustana on IEEE 802.15.4, rakennettu Thread on mesh-verkkotekniikka, jolla on lukuisia etuja muihin langattomiin standardeihin verrattuna.
-
 Thread tukee kahdentyyppisiä laitteita: Full Thread Device (FTD) ja Minimal Thread Device (MTD).
 
-Thread ei ole Zigbeen tai Z-Waven tapaan uuden standardin määrittelevä teknologia, vaan Threadissa hyödynnetään tunnettuja IEEE- ja IETF (Internet Engineering Task Force) -standardeja.
+Thread ei ole Zigbeen tapaan uuden standardin määrittelevä teknologia, vaan Threadissa hyödynnetään tunnettuja IEEE- ja IETF (Internet Engineering Task Force) -standardeja.
 
 
 [thread topology](https://threadgroup.org/BUILT-FOR-IOT/Smart-Home)
