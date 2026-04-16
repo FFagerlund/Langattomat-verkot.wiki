@@ -33,6 +33,8 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 
 Avoimille standardeille ja IPv6-teknologialle, jonka perustana on IEEE 802.15.4, rakennettu Thread on mesh-verkkotekniikka, jolla on lukuisia etuja muihin langattomiin standardeihin verrattuna.
 
+Thread tukee kahdentyyppisiä laitteita: Full Thread Device (FTD) ja Minimal Thread Device (MTD).
+
 [thread topology](https://threadgroup.org/BUILT-FOR-IOT/Smart-Home)
 
 ## Thread taajuuskaistat
