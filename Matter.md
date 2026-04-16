@@ -1,5 +1,5 @@
 Matter on isojen teknologia jättien, kuten Applen, Googlen, Amazonin, Samsung SmartThingsin ja Zigbee Alliancen muodostaman Connectivity Standards Alliancen (CSA) kehittämä
-
+Matter-standardi on avoimen lähdekoodin hanke
 Tarkoitus: Smart Home ympäristön yhdenmukaistaminen ja yksinkertaistaminen. Matter kehitettiin tätä varten.
 
 Se mahdollistaa eri valmistajien laitteiden välisen viestinnän ja niiden yhdessä käyttämisen älykoti ympäristössä. Matter ei siis ole uusi Smart Home järjestelmä, vaan yhteinen kieli, jolla kaikki Matter yhteensopivat Smart Home laitteet kommunikoivat valmistajasta riippumatta.
