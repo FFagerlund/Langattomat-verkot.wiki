@@ -2,7 +2,7 @@ Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä 
 
 # Zigbee-verkot: taajuudet / kanavat
 
-Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu _WPAN-standardi_ perheeseen.
+Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu _WPAN-standardi_ IEEE 802.15.4 perheeseen.
 
 Zigbee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
 
