@@ -17,7 +17,7 @@ Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 
 
 
-## Zigbee
+## Zigbee taajuuskaistat
 | Frequency Band (MHz) | Frequency Range (MHz) | Modulation Technique | Bit Rate (Kbps) | Country | Number of Channels |
 |---|---|---|---|---|---|
 868 |   868-868.6 | BPSK | 20 |  Europe | 1
