@@ -61,3 +61,17 @@ Zigbee = vanhempi, hub-pohjainen, laajempi laitetuki
 
 Matter = avoin älykkään kodin yhteysprotokolla, joka mahdollistaa viestinnän laitteiden, mobiilisovellusten ja pilvipalvelujen välillä.
 
+| Key Factors | Zigbee | Thread |
+|---|---|---|
+| Operating OSI Layers | Physical & MAC | Physical & MAC
+| Interoperability | Limited  to Zigbee-specific devices | Limited  to Thread-specific devices
+| Topology | Mesh | Mesh
+| Latency | Moderate | Low 
+| Security and Authentication | AES-128 encryption, Zigbee Alliance Secure | Built-in support for secure commissioning
+| Market Adoption | High – Widely adopted in smart home devices | Growing – Particularly the adoption in IoT
+| Scalability | Good | Excellent
+| Network and Mesh Management | Centralized coordinator | Self-healing mesh
+| Cloud Integration | Optional – Requires additional gateway | Seamless with Native IPv6
+| Power Performance for Application Packets | Good | Excellent
+| IP Native Integration | None | Yes (IPv6-based protocol)
+| Industry Forum Breadth & Size | Large (Zigbee Alliance) | Large (Thread Group)
