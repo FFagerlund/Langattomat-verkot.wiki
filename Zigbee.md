@@ -1,6 +1,8 @@
 
 https://www.aqara.com/en/blog/zigbee-vs-thread-vs-matter-whats-the-difference/
 
+https://jyx.jyu.fi/bitstreams/73c10f20-14ab-4888-9644-e1e7ff8e36bd/download
+
 # Zigbee-verkot: taajuudet / kanavat
 
 
