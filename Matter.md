@@ -1,4 +1,4 @@
-Matter on isojen teknologia jättien(Connectivity Standards Alliance)
+Matter on isojen teknologia jättien, kuten Applen, Googlen, Amazonin, Samsung SmartThingsin ja Zigbee Alliancen muodostaman Connectivity Standards Alliancen (CSA) kehittämä
 
 Tarkoitus: Smart Home ympäristön yhdenmukaistaminen ja yksinkertaistaminen. Matter kehitettiin tätä varten.
 
