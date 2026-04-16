@@ -30,7 +30,7 @@ Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
 
 
-## Thread
+## Thread taajuuskaistat
 | Center Frequency | Frequency Range | Bandwidth | No. of Channels | Data Rate |
 |---|---|---|---|---|
 868.3 MHz | 868 - 868.6 MHz | 0.6 MHz | 1 MHz | 250 Kbps
