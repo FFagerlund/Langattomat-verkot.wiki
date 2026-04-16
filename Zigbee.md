@@ -9,7 +9,7 @@ https://jyx.jyu.fi/bitstreams/73c10f20-14ab-4888-9644-e1e7ff8e36bd/download
 Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu _WPAN-standardi_ IEEE 802.15.4 perheeseen.
 Sen verkko koostuu kolmesta pääkomponentista: `koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).`
 
-Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon. Laitteiden käyttäminen vaatii yleensä yhteensopivan keskittimen (zigbee zll)
+Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon. Laitteiden käyttäminen vaatii melkein aina (zigbee zll) yhteensopivan keskittimen 
 
 Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
 
