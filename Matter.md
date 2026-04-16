@@ -1,1 +1,2 @@
-Matter on isojen tegnologia jättien yhdessä kehittämä stantardi
+Matter on isojen teknologia jättien(Connectivity Standards Alliance)
+ yhdessä kehittämä stantardi jolla on tarkoitus hallita älukodin eri laitteita
