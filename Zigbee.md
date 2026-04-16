@@ -29,9 +29,9 @@ Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 
 # Thread-verkot: taajuudet / kanavat
 
-Avoimille standardeille ja IPv6-teknologialle, jonka perustana on IEEE 802.15.4, rakennettu Thread on mesh-verkkotekniikka, jolla on lukuisia etuja muihin langattomiin standardeihin verrattuna.
-
 Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
+
+Avoimille standardeille ja IPv6-teknologialle, jonka perustana on IEEE 802.15.4, rakennettu Thread on mesh-verkkotekniikka, jolla on lukuisia etuja muihin langattomiin standardeihin verrattuna.
 
 [thread topology](https://threadgroup.org/BUILT-FOR-IOT/Smart-Home)
 
