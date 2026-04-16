@@ -9,3 +9,4 @@ yhdessä kehittämä stantardi jolla on tarkoitus hallita älykodin eri laitteit
 
 # yleistä
 
+Kytketyt laitteet voivat viestiä keskenään talon sisäisesti ilman yhteyttä pilvipalveluun.
