@@ -30,6 +30,7 @@ Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 
 Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
 
+[thread topology](https://threadgroup.org/BUILT-FOR-IOT/Smart-Home)
 
 ## Thread taajuuskaistat
 | Keskitaajuus | Taajuusalue | Kaistanleveys| Kanavien määrä | Tiedonsiirtonopeus |
