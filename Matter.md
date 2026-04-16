@@ -1,7 +1,6 @@
 Matter on isojen teknologia jättien(Connectivity Standards Alliance)
 
-Tarkoitus: Smart Home ympäristön yhdenmukaistaminen ja yksinkertaistaminen. Matter kehitettiin tätä varten.
-
+Tarkoitus: Smart Home ympäristön yhdenmukaistaminen ja yksinkertaistaminen. Matter kehitettiin tätä varten. Se mahdollistaa eri valmistajien laitteiden välisen viestinnän ja niiden yhdessä käyttämisen älykoti ympäristössä.
 
  yhdessä kehittämä stantardi jolla on tarkoitus hallita älykodin eri laitteita, se luotiin ajatuksella että eri yhtiöiden äly-laitteet voivat toimia useilla eri alustoilla ja useiden laitteiden kanssa
 # yleistä
