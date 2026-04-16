@@ -2,6 +2,7 @@
 https://www.aqara.com/en/blog/zigbee-vs-thread-vs-matter-whats-the-difference/
 
 # Zigbee-verkot: taajuudet / kanavat
+<img alt="Zigbee" src="https://github.com/user-attachments/assets/7e65be8e-f749-468c-9fcd-93f0e220f31a" />
 
 Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standardi kuuluu _WPAN-standardi_ IEEE 802.15.4 perheeseen.
 
