@@ -1,4 +1,5 @@
-Tehtävänä on tutustua erilaisiin langattomiin verkkoteknologioihin ja tehdä kustakin oma Wiki-sivu
+
+https://www.aqara.com/en/blog/zigbee-vs-thread-vs-matter-whats-the-difference/
 
 # Zigbee-verkot: taajuudet / kanavat
 
