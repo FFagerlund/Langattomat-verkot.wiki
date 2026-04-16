@@ -17,10 +17,6 @@ Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 
 
 
-Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
-
-
-
 ## Zigbee
 | Frequency Band (MHz) | Frequency Range (MHz) | Modulation Technique | Bit Rate (Kbps) | Country | Number of Channels |
 |---|---|---|---|---|---|
@@ -28,7 +24,11 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 915 | 902-928 | BPSK | 40 | USA and Australia | 1-10, 13 (North America)
 2400 | 2400-2483.5 | OQPSK | 250 | Worldwide | 16
 
+
 # Thread-verkot: taajuudet / kanavat
+
+Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin laitteille. Se mahdollistaa laitteiden suoran kommunikoinnin ilman keskitettyä siltaa, mikä vähentää viivettä ja parantaa kattavuutta. Thread-verkko tarvitsee toimiakseen reunareitittimen (kuten Apple TV tai Google Nest), joka yhdistää verkon internetiin. 
+
 
 ## Thread
 | Center Frequency | Frequency Range | Bandwidth | No. of Channels | Data Rate |
