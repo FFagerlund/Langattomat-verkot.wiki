@@ -6,9 +6,7 @@ Zigbee nimellä tunnettu pienitehoinen, lyhyen kantaman radioliikenteen standard
 
 Zigbee-verkko koostuu kolmesta pääkomponentista: koordinaattoreista (co-ordinator), reitittimistä (router) ja päätelaitteista (end device).
 
-``
 Ensimmäiset Zigbee-spesifikaatiot määrittelivät useita erillisiä Zigbee-laiteprofiileja muun muassa kotiautomaatioon, älymittaukseen sekä terveydenhuoltoon.
-``
 
 Zigbee-laitteiden käyttäminen vaatii yhteensopivan keskittimen
 Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käyttö ei vaadi erillistä lupaa.
@@ -16,8 +14,6 @@ Zigbee toimii ISM (Industrial, Scientific and Medical) taajuusalueella. Sen käy
 Zigbee verkkotopologiat 
 Kolme eri verkkotopologiaa, jotka ovat tähti, puu ja verkko (mesh)
 <img alt="Untitled Diagrtöoaitpiajptjawam drawio" src="https://github.com/user-attachments/assets/35caebc4-b9bf-49eb-874d-24a3354c4cad" />
-
-
 
 
 
@@ -32,7 +28,8 @@ Thread on moderni, matalaenerginen ja luotettava mesh-verkkoteknologia älykodin
 915 | 902-928 | BPSK | 40 | USA and Australia | 1-10, 13 (North America)
 2400 | 2400-2483.5 | OQPSK | 250 | Worldwide | 16
 
-2. Thread-verkot: taajuudet / kanavat
+# Thread-verkot: taajuudet / kanavat
+
 ## Thread
 | Center Frequency | Frequency Range | Bandwidth | No. of Channels | Data Rate |
 |---|---|---|---|---|
